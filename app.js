@@ -180,6 +180,7 @@
     }
 
     function start() {
+      if (canvas.width < 4 || canvas.height < 4) resize();
       if (raf || reduce || !visible) return;
       last = performance.now(); t0 = performance.now();
       raf = requestAnimationFrame(frame);
@@ -202,7 +203,7 @@
       }, { threshold: 0 }).observe(canvas);
     }
     canvas.__start = start;
-    canvas.__resize = function () { stop(); resize(); start(); };
+    canvas.__resize = function () { visible = true; stop(); resize(); start(); };
     if ('ResizeObserver' in window) {
       new ResizeObserver(function () { canvas.__resize(); }).observe(canvas);
     }
