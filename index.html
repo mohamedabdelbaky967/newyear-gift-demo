@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كل سنة وانت معايا</title>
+<meta name="description" content="صفحة رأس السنة: عدّاد لـ٢٠٢٧، لحظات السنة اللي فاتت، صور، رسالة، وأغنية.">
+<meta name="theme-color" content="#080d1c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="كل سنة وانت معايا">
+<meta property="og:description" content="عدّاد ٢٠٢٧، لحظات السنة، صور، رسالة، وأغنية — صفحة رأس السنة.">
+<meta property="og:image" content="photos/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23e8b877' d='M12 2l2.2 6.2L20.5 10l-5.3 3.6L17 20l-5-3.3L7 20l1.8-6.4L3.5 10l6.3-1.8z'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-locked">
+
+<!-- ============ شاشة الكود ============ -->
+<section class="gate" id="gate">
+  <canvas class="gate-sky" id="gate-sky" aria-hidden="true"></canvas>
+  <div class="gate-card">
+    <div class="gate-star" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="30" height="30" fill="#e8b877"><path d="M12 2l2.2 6.2L20.5 10l-5.3 3.6L17 20l-5-3.3L7 20l1.8-6.4L3.5 10l6.3-1.8z"/></svg>
+    </div>
+    <p class="gate-year">٢٠٢٧</p>
+    <h1 class="gate-title">في حاجة مستنياك</h1>
+    <p class="gate-sub">اكتب الكود اللي وصلك، وافتح السنة الجديدة</p>
+    <form id="gate-form" class="gate-form" autocomplete="off">
+      <label class="sr-only" for="pw">الكود</label>
+      <input id="pw" class="gate-input" type="text" placeholder="الكود" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="go">
+      <button class="gate-btn" type="submit">افتح</button>
+    </form>
+    <p class="gate-error" id="gate-error" role="alert" aria-live="polite"></p>
+    <p class="gate-hint">الكود: <strong>newyear2027</strong></p>
+  </div>
+</section>
+
+<!-- ============ الموقع ============ -->
+<main id="site" hidden>
+
+  <header class="hero">
+    <div class="hero-photo" aria-hidden="true"></div>
+    <canvas class="hero-sky" id="hero-sky" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="eyebrow">رأس السنة ٢٠٢٧</p>
+      <h1 class="hero-title">كل سنة<br>وانت معايا</h1>
+      <p class="hero-sub">سنة عدّت بسرعة، وأحلى حاجة فيها إنك كنت جزء منها. فاضل شوية وتبدأ سنة جديدة، وأنا عايز أبدأها معاك.</p>
+
+      <div class="count" id="count">
+        <p class="count-lbl" id="count-lbl">فاضل على ٢٠٢٧</p>
+        <div class="count-row" id="count-row">
+          <div class="c-box"><span class="c-num" id="c-d">—</span><span class="c-lbl">يوم</span></div>
+          <div class="c-box"><span class="c-num" id="c-h">—</span><span class="c-lbl">ساعة</span></div>
+          <div class="c-box"><span class="c-num" id="c-m">—</span><span class="c-lbl">دقيقة</span></div>
+          <div class="c-box"><span class="c-num" id="c-s">—</span><span class="c-lbl">ثانية</span></div>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#moments" aria-label="انزل للحظات"><span></span></a>
+  </header>
+
+  <section class="section moments-section" id="moments">
+    <div class="section-head reveal">
+      <p class="kicker">٢٠٢٦ في حتة واحدة</p>
+      <h2>لحظات السنة اللي فاتت</h2>
+      <p class="lede">ستة لحظات من سنة كاملة، كل واحدة ليها طعم مختلف.</p>
+    </div>
+    <ol class="timeline">
+      <li class="tl-item reveal">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-month">يناير</p>
+        <h3 class="tl-title">أول قهوة في السنة</h3>
+        <p class="tl-text">قعدنا نخطط لحاجات نصها ماحصلش، وضحكنا على النص التاني.</p>
+      </li>
+      <li class="tl-item reveal">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-month">مارس</p>
+        <h3 class="tl-title">الرحلة اللي في آخر لحظة</h3>
+        <p class="tl-text">قررناها وإحنا واقفين، ورجعنا بنحكي عنها شهر كامل.</p>
+      </li>
+      <li class="tl-item reveal">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-month">مايو</p>
+        <h3 class="tl-title">قعدة على البحر</h3>
+        <p class="tl-text">ساعتين من غير كلام، وطلعت أحلى ساعتين في الشهر.</p>
+      </li>
+      <li class="tl-item reveal">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-month">يوليو</p>
+        <h3 class="tl-title">السطح لحد الفجر</h3>
+        <p class="tl-text">الحر اللي خلانا نضحك على كل حاجة، والهوا اللي جاب آخر الحكاية.</p>
+      </li>
+      <li class="tl-item reveal">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-month">سبتمبر</p>
+        <h3 class="tl-title">قلنا الحلم بصوت عالي</h3>
+        <p class="tl-text">وأول مرة حسينا إنه مش كبير علينا، وإننا نقدر نبدأ.</p>
+      </li>
+      <li class="tl-item reveal">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-month">ديسمبر</p>
+        <h3 class="tl-title">شكرنا السنة واستنينا اللي جاية</h3>
+        <p class="tl-text">قعدنا نعدّ الحلو، ولقيناه أكتر من الوحش بكتير.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section gallery-section" id="gallery">
+    <div class="section-head reveal">
+      <p class="kicker">صور</p>
+      <h2>لحظات بحبها</h2>
+      <p class="lede">كل صورة فيهم ليها يوم، وكل يوم ليه حكاية.</p>
+    </div>
+    <div class="gallery">
+      <figure class="shot shot-tall reveal">
+        <img src="photos/p1.jpg" alt="إيد شايلة شمعة نار في الليل" loading="lazy">
+        <figcaption>أول شرارة في السنة</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="photos/p2.jpg" alt="ألعاب نارية في سما الليل" loading="lazy">
+        <figcaption>لما السما احتفلت معانا</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="photos/p3.jpg" alt="أنوار مدينة على الماية بالليل" loading="lazy">
+        <figcaption>المدينة اللي سهرت معانا</figcaption>
+      </figure>
+      <figure class="shot shot-tall reveal">
+        <img src="photos/p4.jpg" alt="شارع هادي بنور دافي بالليل" loading="lazy">
+        <figcaption>مشيناها سوا مرة</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section letter-section">
+    <div class="letter reveal">
+      <p class="letter-date">٣١ ديسمبر ٢٠٢٦</p>
+      <h2>مريم،</h2>
+      <p>قبل ما السنة تخلص، عايز أقولك حاجة: السنة دي عدت بسرعة مش طبيعية، وأنا حاسس إني لسه محكيتلكش نص اللي جوايا.</p>
+      <p>في حاجات كتير اتغيرت فيّ السنة دي، وأحسن حاجة فيها إنك كنتي موجودة. لما الدنيا زحمت، لقيتك واقفة جنبي من غير ما أطلب. ولما فرحت، كنتي أول واحدة عرفت.</p>
+      <p>السنة الجديدة مش وعد بحياة مثالية، بس وعد إني أحاول أكون أحسن معاك: أسمعك أكتر، وأزعلك أقل، وأخلي الحلو بينا أكتر من الوحش.</p>
+      <p>كل حاجة وحشة عدت، وكل حاجة حلوة لسه جاية. وأنا مستنيها معاكي، واحدة واحدة.</p>
+      <p>كل سنة وانت معايا. وكل سنة بحبك أكتر من اللي قبلها.</p>
+      <p class="letter-sign">— كريم</p>
+    </div>
+  </section>
+
+  <section class="section player-section">
+    <div class="player reveal">
+      <div class="player-art" aria-hidden="true">
+        <img src="photos/p2.jpg" alt="">
+      </div>
+      <div class="player-body">
+        <p class="player-eyebrow">أغنية</p>
+        <h2 class="player-title">أغنيتنا للسنة الجديدة</h2>
+        <p class="player-meta">شغّلها واقرا الرسالة تاني</p>
+        <div class="player-controls">
+          <button class="play-btn" id="play" type="button" aria-label="تشغيل الأغنية">
+            <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+          </button>
+          <div class="player-track">
+            <div class="bar" id="bar" role="slider" tabindex="0" aria-label="شريط التقدم" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="bar-fill" id="bar-fill"></div>
+            </div>
+            <div class="player-times"><span id="t-cur">0:00</span><span id="t-dur">0:00</span></div>
+          </div>
+        </div>
+        <audio id="audio" src="song.mp3" preload="metadata" loop></audio>
+      </div>
+    </div>
+  </section>
+
+  <section class="section closing-section">
+    <div class="closing reveal">
+      <svg class="closing-star" viewBox="0 0 24 24" width="34" height="34" fill="#e8b877" aria-hidden="true"><path d="M12 2l2.2 6.2L20.5 10l-5.3 3.6L17 20l-5-3.3L7 20l1.8-6.4L3.5 10l6.3-1.8z"/></svg>
+      <p class="closing-line">كل سنة وانت معايا</p>
+      <p class="closing-from">كريم و مريم</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p class="credit">Made by Mohamed Abdelbaky</p>
+  </footer>
+</main>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="app.js"></script>
+</body>
+</html>
