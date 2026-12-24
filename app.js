@@ -108,7 +108,8 @@
 
     function resize() {
       var r = canvas.getBoundingClientRect();
-      w = Math.max(1, r.width); h = Math.max(1, r.height);
+      if (r.width < 2 || r.height < 2) return;      // مش ظاهر لسه
+      w = r.width; h = r.height;
       canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       stars = [];
@@ -201,6 +202,10 @@
       }, { threshold: 0 }).observe(canvas);
     }
     canvas.__start = start;
+    canvas.__resize = function () { stop(); resize(); start(); };
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(function () { canvas.__resize(); }).observe(canvas);
+    }
   })();
 
   /* ============================================================
@@ -231,6 +236,7 @@
     observeReveals();
     if (!reduce) confetti();
     var c = document.getElementById('hero-sky');
+    if (c && c.__resize) c.__resize();
     if (c && c.__start) c.__start();
     tryPlay();
   }
